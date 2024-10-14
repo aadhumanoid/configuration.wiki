@@ -2,6 +2,6 @@
 
 Stay Connected:
 
-📧 [email@example.com](mailto:email@example.com) | 🌐 [Website](https://example.com)
+📧 [Al-Aadiyaat](mailto:digtaalfathir36@gmail.com) | 🌐 [Website](https://alaadiyaatuny.com)
 
-© 2024 [Nama Anda]. Made with ❤️.
+© 2024 [Rifky Andigta Al-Fathir]. Made with ❤️.
