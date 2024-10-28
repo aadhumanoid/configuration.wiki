@@ -1,0 +1,438 @@
+# INSTALL JETPACK (ubuntu18.04 untuk jetson)
+
+Download jetpack 4.6.1:
+[jetpack](https://developer.nvidia.com/embedded/l4t/r32_release_v7.1/jp_4.6.1_b110_sd_card/jeston_nano/jetson-nano-jp461-sd-card-image.zip)
+
+flash jetpack menggunakan balena etcher:
+[balena etcher](https://www.balena.io/etcher#download-etcher)
+
+Tancapkan sdcard jetson. pilih image jetpack. Pilih sdcard jetson di balena etcher dan pencet flash.
+
+Tancapkan sdcard yang sudah diflash ke jetson.
+Tancapkan monitor dan hidupkan jetson.
+
+Setup keyboard, timezone, user, dan juga expand filesystem.
+gunakan ukuran filesystem maksimal.
+
+
+### POWER
+**Gunakan power mode overclock / MAXN / 10W**
+
+Cek sumber terlebih dahulu, pastikan kabel sumber tidak terbalik. **Reverse polarity / over voltage bisa rusak permanen.**
+
+Jangan Pakai sumber USB, ganti pakai DC 5V jack. (Janlup short jumper J48).
+
+Gunanakan GPIO, in-case power via DC jack rusak.
+
+#### FAN
+Perlu gunakan fan, power fan bisa ambil lewat gpio atau pin cpu fan (**liat dokumentasi cpu fan dulu** kalau mau pakai pin cpu fan).
+
+### Camera
+
+Gunakan CSI/MIPI Camera seperti raspi camera v2.
+Exposure time / shutter speed harus diset rendah agar gambar tidak blur. 
+Pastikan kabel camera tidak terbalik. Gunakan pin cam0 atau cam1.
+
+### CUDA
+Gunakan versi dari jetpack. Jetson nano max di versi 10.2. Sudah tidak support versi >= 11. 
+
+Jetpack terbaru untuk jetson nano adalah 4.6.
+ada cuda 10.2 dan TensorRT 8.2.
+Di python juga sudah terinstall tapi di versi python3.6. Pycuda hrus diinstall sendiri.
+
+**Jangan coba install cuda versi >= 11 untuk jetson nano.**
+
+### Upgrade
+Jika sudah pakai jetson ORIN atau XAVIER bisa pakai jetpack versi >= 5.
+bisa install cuda versi >= 11.
+
+Model DL terbaru hanya support untuk cuda >= 11.
+
+
+#### Versi ubuntu
+Untuk ubuntu versi >= 20 untested (kemungkinan ada package yang tidak support, perlu build from source) ros juga harus pakai noetic untuk ubuntu 20.04.
+
+#### Versi ROS
+**Currently support ROS Melodic** upgrade dari ROS Kinetic.
+
+ROS Noetic untested.
+
+ROS 2 untested/unexplored (perlu rebuild code).
+
+Butuh GCC/G++11 untuk current ROS.
+
+#### Versi Python
+Gunakan python >= 3.7 karena AIORTC hanya support di versi >= 3.7
+AIORTC untuk streaming video dari jetson.
+
+Untuk jetson nano bisa pakai versi lebih tinggi tetapi harus build package torch, tensorrt, aiortc sendiri pakai wheel.
+
+Next gen jetson aman untuk upgrade > 3.7. 
+
+### Downlaod wheels:
+
+[torch 1.10.0 py37 cuda10.2](https://drive.google.com/file/d/1nmLyLR_EMVfGUZqq6ma-RDbW0EjEPF5F/view?usp=sharing)
+[tensorrt 8.2.1.8 py37 cuda 10.2](https://drive.google.com/file/d/1Cc68L5vhlNStPMMSiDrk3JUuIKCzGFKH/view?usp=sharing)
+
+# INSTALL PYTHON 3.7
+```
+
+sudo apt update
+sudo apt install software-properties-common
+sudo add-apt-repository ppa:deadsnakes/ppa
+
+sudo apt-get update
+sudo apt install python3.7
+
+cd /usr/bin
+```
+pastikan ada python3.7
+
+
+### Replace link python
+```
+sudo rm python
+sudo rm python3
+sudo rm python3m
+
+sudo ln -s python3.7 python
+sudo ln -s python3.7 python3
+sudo ln -s python3.7m python3m
+```
+Pastikan link sudah benar
+
+```
+sudo apt install python3-pip
+sudo apt remove python3-dev
+sudo apt install python3.7-dev
+```
+
+
+### install packages
+`sudo apt-get install nano`
+
+`sudo apt-get install libboost-all-dev -y`
+
+`sudo apt-get install python-numpy -y`
+
+`sudo apt-get install build-essential python-dev python-setuptools libboost-python-dev libboost-thread-dev -y`
+
+`sudo apt-get install libjpeg-dev zlib1g-dev libpython3.7-dev`
+
+`sudo apt-get install libavcodec-dev libavformat-dev libswscale-dev`
+
+`pip3 install simple-pid`
+
+`pip3 install simple-websocket-server`
+
+`pip3 install --upgrade pip`
+
+`python3 -m pip install --upgrade setuptools`
+
+`sudo apt-get install libsrtp2-dev`
+
+`pip3 install aiortc`
+
+Kalau ada pacakage yang belum resolve bisa coba uninstall terus install lagi:
+(Kemungkinan bisa karena sudah terinstall di python 3.6 dari default jetpack4.6)
+
+`sudo pip3 remove [package]`
+`sudo pip3 install [package]`
+
+Kalau masih belum bisa jalan terakhir build package from source terus install via wheel.
+
+### install pycuda
+edit `~/.bashrc`
+```
+export PATH=/usr/local/cuda-10.2/bin${PATH:+:${PATH}}
+export LD_LIBRARY_PATH=/usr/local/cuda-10.2/lib${LD_LIBRARY_PATH:+:${LD_LIBRARY_PATH}}
+export PYTHONPATH=/home/pono/.local/lib/python3.7/site-packages/:$PYTHONPATH
+```
+
+```
+pip3 install pycuda --user
+```
+
+(warning dependency error) install dependency-nya juga kalau ada
+
+### Numpy
+Gunakan numpy versi 1.21.6 atau build torch sendiri.
+
+```
+pip3 install numpy==1.21.6
+```
+
+
+### Install JTOP
+JTOP untuk monitoring resource.
+
+`sudo -H pip3 install -U jetson-stats`
+`sudo reboot`
+
+Jalankan jtop:
+`jtop`
+
+### Fix apt python header
+Karena upgrade ke versi 3.7. Apt tetap pakai 3.6. Versi 3.6 Jangan dihapus.
+Edit `add-apt-repositories`:
+
+`sudo nano /usr/bin/add-apt-repository`
+
+ganti baris pertama python3 ke python3.6
+```
+#!/usr/bin/python3.6
+
+from __future__ import print_function
+
+import io
+import os
+import re
+import sys
+```
+
+# Install TensorRT
+TensorRT sudah terinstall (8.2 GA), Gunakan TensorRT yang paling tinggi tapi support cuda 10.2
+
+Karena upgrade ke python versi 3.7 maka harus install TensorRT untuk Python3.7. Gunakan Wheel ini:
+
+[tensorrt 8.2.1.8 py37 cuda 10.2](https://drive.google.com/file/d/1Cc68L5vhlNStPMMSiDrk3JUuIKCzGFKH/view?usp=sharing)
+
+Install Wheel:
+`pip3 install [file wheel]`
+
+### Build from source
+[Docs official](https://github.com/NVIDIA/TensorRT/tree/release/8.2/python#readme)
+
+Bila butuh versi custom bisa clone repository pada branch release8.2 secara recursive (clone berserta subrepo).
+
+(sesuaikan nama branch)
+`git clone --depth 1 --branch 8.2.1 https://github.com/NVIDIA/TensorRT.git TensorRT`
+
+`cd TensorRT`
+`git submodule update --init --recursive`
+
+Ikuti langkah [Docs official](https://github.com/NVIDIA/TensorRT/tree/release/8.2/python#readme)
+
+Build nya disamain kayak tempat github.com
+Terus di lihat adalah file yang gak ke clone, terus di clone manual
+Ada beberapa path di dalam build.sh juga yang di ubah 
+Onnx protobuf
+pyconfig dari yang mana aja boleh
+
+# Install Torch
+Harus pakai versi < 2.0, lebih butuh cuda versi > 11. (currently impossible).
+
+Pakai setuptools versi `setuptools==58.3.0` lebih tinggi ada error version.
+
+##### Install Dependecy :
+`sudo apt-get install python3-pip libjpeg-dev libopenblas-dev libopenmpi-dev libomp-dev`
+
+`sudo -H pip3 install future`
+
+`sudo pip3 install -U --user wheel mock pillow`
+
+`sudo -H pip3 install testresources`
+
+`sudo -H pip3 install setuptools==58.3.0`
+
+`sudo -H pip3 install Cython`
+
+##### Download wheel torch sesuai dengan versi python :
+
+[torch 1.10.0 py37 cuda10.2](https://drive.google.com/file/d/1nmLyLR_EMVfGUZqq6ma-RDbW0EjEPF5F/view?usp=sharing)
+
+pakai wget atau gdown atau copas lewat ftpclient:
+`wget [link ke download wheel]`
+
+
+##### Install PyTorch wheel :
+Contoh command install pytorch: (sesuaikan nama file wheel)
+`sudo -H pip3 install torch-1.10.0a0+git36449ea-cp37-cp37m-linux_aarch64.whl`
+
+# Install OPENCV
+[referensi docs](https://qengineering.eu/install-opencv-4.5-on-jetson-nano.html)
+
+**Harus install from source agar gpu accelerated.**
+Bisa install versi latest.
+
+### ENLARGE FILE SWAP:
+
+`sudo apt-get install dphys-swapfile`
+
+`sudo nano /sbin/dphys-swapfile`
+![image](https://qengineering.eu/my_gallery/SwapMaxJetson.webp)
+
+`sudo nano /etc/dphys-swapfile`
+![image](https://qengineering.eu/my_gallery/SwapMaxJetsonPy2.webp)
+
+
+`sudo reboot`
+
+check dengan `free -m` pastikan swap sudah lebih dari 4gb.
+
+### Download install.sh dari QEngineer
+(sesuaikan versi)
+
+`wget https://github.com/Qengineering/Install-OpenCV-Jetson-Nano/raw/main/OpenCV-4-6-0.sh`
+
+`chmod +x ./OpenCV-4-6-0.sh`
+
+jalankan file `./OpenCV-4-6-0.sh`
+
+### Fix CV2 no found
+Cek import cv2 di python:
+Jalankan `import cv2`
+
+Jika unresolved:
+
+kemungkinan modul terinstall di `sites-packages` atau `dist-packages` yang salah.
+
+Cek `/usr/lib/python3.7/sites-packages` dan `/usr/local/libpython3.7/dist-packages`.
+
+bisa link atau move folder cv2 di lokasi python module yang benar.
+
+misal lokasi yang benar di `/usr/lib/python3.7/site-packages/cv2`:
+`ln -s /usr/lib/python3.7/site-packages/cv2 /usr/local/lib/python3.7/dist-packages/cv2`
+
+edit isi dari opencv diarahkan ke folder .local…./site-packages
+
+/usr/lib/python3/dist-packages
+
+# Install ROS
+
+[Official docs](http://wiki.ros.org/melodic/Installation/Ubuntu)
+
+(download > 2GB)
+
+`sudo apt install curl`
+
+`sudo sh -c 'echo "deb http://packages.ros.org/ros/ubuntu $(lsb_release -sc) main" > /etc/apt/sources.list.d/ros-latest.list'`
+`curl -s https://raw.githubusercontent.com/ros/rosdistro/master/ros.asc | sudo apt-key add -`
+`sudo apt-get update`
+
+Jika source tidak ditemukan atau offline bisa coba lewat mirror.
+
+Pastikan juga repository enable multiverse, universe, dan restricted di `/etc/apt/sources.list`.
+
+`sudo apt install ros-melodic-desktop-full`
+`sudo apt install python-rosdep python-rosinstall python-rosinstall-generator python-wstool build-essential`
+`sudo apt install python-rosdep`
+`pip3 install rospkg`
+`sudo apt install libncurses5-dev v4l-utils`
+
+`echo "source /opt/ros/melodic/setup.bash" >> ~/.bashrc`
+
+# SWITCH GCC/G++11
+ROS melodic butuh gccg++11
+
+##### Install gccg++11:
+`sudo add-apt-repository -y ppa:ubuntu-toolchain-r/test`
+
+`sudo apt install -y gcc-11`
+
+`sudo apt install -y g++-11`
+
+##### link ke gccg++11:
+
+`sudo rm /usr/bin/gcc`
+
+`sudo rm /usr/bin/g++`
+
+`sudo ln -s /usr/bin/gcc-11 /usr/bin/gcc`
+
+`sudo ln -s /usr/bin/g++-11 /usr/bin/g++`
+
+# Setup workspace
+
+Sesuaikan nama user:
+
+`sudo bash -c 'echo "@name - rtprio 99" > /etc/security/limits.d/robotis-rtprio.conf'`
+
+`sudo gpasswd -a name dialout`
+
+`sudo usermod -aG dialout name`
+
+`git clone ...`
+
+`catkin_make`
+
+install semua yang dibutuhkan dengan `pip3 install ...`
+
+`nano ~/.bashrc`
+
+```
+source /home/name/agen3/devel/setup.sh
+```
+
+`source ~/.bashrc`
+
+### SETUP WEBSERVER
+`sudo apt install apache2`
+
+Edit apache2.conf:
+`sudo nano /etc/apache2/apache2.conf`
+
+Download www dan tarus di workspace:
+`chmod -R 777 www/`
+
+```
+<Directory /home/name/agen3/www>     # EDIT BARIS INI (SESUAIKAN NAMA USER)
+        Options Indexes FollowSymLinks
+        AllowOverride None
+        Require all granted
+</Directory>
+```
+Edit 000-default.conf:
+`sudo nano /etc/apache2/sites-available/000-default.conf`
+
+```
+        ServerAdmin webmaster@localhost
+        DocumentRoot /home/name/agen3/www  # EDIT BARIS INI
+
+        # Available loglevels: trace8, ..., trace1, debug, info, notice, warn,
+```
+Restart service:
+`sudo service apache2 restart`
+
+# Persistence USB-port
+
+[referensi docs](https://inegm.medium.com/persistent-names-for-usb-serial-devices-in-linux-dev-ttyusbx-dev-custom-name-fd49b5db9af1)
+
+Tancapkan dulu u2d2 nya ke port USB
+
+Temukan opencr atau u2d2 ada di port apa
+
+`sudo lsusb`
+
+`sudo udevadm info --name=/dev/ttyUSB0 --attribute-walk`
+
+Temukan idVendor dan idProduct yang paling atas dan catat.
+
+`sudo touch /etc/udev/rules.d/10-anu.rules`
+
+`sudo nano /etc/udev/rules.d/10-anu.rules`
+
+Isi dengan baris berikut (sesuaikan idVendor dan idProduct):
+`ACTION=="add", ATTRS{idVendor}=="0403", ATTRS{idProduct}=="6014", SYMLINK+="ttyOPENCR", MODE="666", GROUP="dialout"`
+
+`sudo udevadm control --reload-rules && udevadm trigger`
+
+`sudo reboot`
+
+# Build Model
+
+Gunakan [labelimg](https://github.com/heartexlabs/labelImg) untuk labeling. Min 2K dataset.
+
+Gunakan repo [wongkinyui](https://github.com/WongKinYiu/yolov7)
+
+Gunakan [notebook ini](https://colab.research.google.com/drive/1m-zB5pSirxxi1x-6ghxJvQv3OoXRFfbD?usp=sharing) untuk training model. Min 50 epoch batch 128. Pick best.
+
+Gunakan [notebook ini](https://colab.research.google.com/drive/14ZEBUVtNkUkM7LCWE6riJ_gpPiJPbwx3?usp=sharing) untuk generate file onnx. Kemudian download file onnx ke jetson.
+
+(sesuaikan akurasi target model `int8` atau `fp16`)
+(sesuaikan juga nama file)
+
+Gunakan trtexec untuk generate file TRT:
+`/usr/src/tensorrt/bin/trtexec --onnx=yolov7-tiny.onnx --saveEngine=yolov7-tiny-nms.trt --fp16`
+
+Jika pakai cuda >=11 bisa gunakan [repo Linaom1214](https://github.com/Linaom1214/tensorrt-python.git) untuk generate file TRT.
