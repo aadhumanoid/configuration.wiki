@@ -1,6 +1,6 @@
 # INSTALL JETPACK (ubuntu18.04 untuk jetson)
 
-Download MiniTool (Membersihkan Sd Card pada saat Install Ulang) : [minitool] (https://partition-magic.id.uptodown.com/windows)
+Download MiniTool (Membersihkan Sd Card pada saat Install Ulang) : [minitool](https://partition-magic.id.uptodown.com/windows)
 
 Pakai Card Reader untuk membaca sd card di laptop -> Buka Minitool -> Klik Disk yang akan dibersihkan -> Dibagian Kiri Pilih "Delete All Partition" -> Lalu Klik Apply -> Pilih "Create Partition" -> mas veri
 
@@ -156,6 +156,7 @@ export PYTHONPATH=/home/pono/.local/lib/python3.7/site-packages/:$PYTHONPATH
 ```
 
 ```
+source ~/.bashrc
 pip3 install pycuda --user
 ```
 
