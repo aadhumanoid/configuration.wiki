@@ -363,7 +363,17 @@ Sesuaikan nama user:
 
 `catkin_make`
 
-install semua yang dibutuhkan dengan `pip3 install ...`
+install semua yang dibutuhkan dengan 
+
+`sudo apt install python3-rospkg`
+
+`sudo apt install ros-melodic-rospy`
+
+`sudo apt install ros-melodic-tf`
+
+`sudo apt install ros-melodic-defusedxml`
+
+`sudo apt install ros-melodic-netifaces`
 
 `nano ~/.bashrc`
 
