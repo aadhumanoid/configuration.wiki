@@ -1,12 +1,12 @@
-# Instalasi Odroid XU-4
-
 ## Persiapan
 1. **Siapkan eMMC**
 2. **Siapkan card reader**
 3. **Siapkan converter eMMC to microSD**
 4. **Download [BalenaEtcher](https://www.balena.io/etcher/)**
 
-## Download File Image Ubuntu Odroid-XU4
+## Install Ubuntu
+
+### Download File Image Ubuntu Odroid-XU4
 - **Ubuntu 18.04:**
   [Unduh file Ubuntu 18.04](https://odroid.in/ubuntu_18.04lts/XU3_XU4_MC1_HC1_HC2/ubuntu-18.04.3-4.14-mate-odroid-xu4-20190929.img.xz)  
   Pastikan file bernama `XU4` dengan ukuran lebih dari 1GB dan format akhir `.img.xz`  
@@ -17,7 +17,7 @@
   Pastikan file memiliki ukuran lebih dari 1GB dan format akhir `.img.xz`  
   (Contoh: `ubuntu-16.04-4.14-mate-odroid-xu4-20180501.img.xz`)
 
-## Proses Flashing eMMC
+### Proses Flashing eMMC
 1. Install dan jalankan **BalenaEtcher**.
 ![BalenaEtcher](https://img.utdstc.com/screen/482/355/482355a38061f7f7e2c94a1f556c847a550c4c647ecaedc5ceb3237d15b64f91:600)
 2. Pilih image yang sudah diunduh.
@@ -26,7 +26,7 @@
 5. Klik **Flash**.
 6. Tunggu proses selesai.
 
-## Pengaturan Monitor (Jika Tidak Tampil di Layar)
+### Pengaturan Monitor (Jika Tidak Tampil di Layar)
 1. Tancapkan card reader yang sudah berisi eMMC.
 2. Abaikan notifikasi untuk format.
 3. Buka disk boot.
@@ -39,7 +39,7 @@
 6. **Hilangkan tanda pagar `#` sebelum `setenv`, lalu SAVE.**
 7. Tancapkan kembali eMMC ke Odroid.
 
-## Startup Pertama Odroid XU4
+### Startup Pertama Odroid XU4
 1. Pasang eMMC ke Odroid XU4.
 2. Hubungkan **HDMI** ke monitor.
 3. Tancapkan power, pastikan tegangan 5V.
@@ -47,7 +47,7 @@
 5. Tunggu sampai monitor menampilkan halaman welcome Ubuntu.
 6. Hubungkan ke internet melalui **WIFI** atau **LAN**.
 
-## Update dan Instalasi Driver
+### Update dan Instalasi Driver
 1. Buka terminal dan jalankan perintah berikut:
    ```bash
    sudo killall apt apt-get
@@ -68,9 +68,9 @@
    sudo apt nautilus
    ```
 
-## Install xRDP (Untuk Akses Odroid via Windows)
+### Install xRDP (Untuk Akses Odroid via Windows)
 
-### Ubuntu 18.04
+#### Ubuntu 18.04
 1. Download [script installer xRDP](https://drive.google.com/file/d/1rYJgwwi9VV9FDyVVLv8ibpS__yaDSA0V/view?usp=sharing).
 2. Pindahkan file script tersebut ke direktori **home**.
 3. Buka terminal (tidak perlu `sudo su`).
@@ -85,7 +85,7 @@
 5. Masukkan password odroid
 6. Tunggu proses instalasi hingga selesai.
 
-### Ubuntu 16.04
+#### Ubuntu 16.04
 1. Buka terminal.
 2. Ketik perintah (dengan password: odroid):
    ```bash
@@ -99,7 +99,9 @@
    sudo sed -i.bak '/fi/a #xrdp multiple users configuration \n mate-session \n' /etc/xrdp/startwm.sh
    ```
 
-## Setting LAN Static (Digunakan untuk Mengakses Odroid via LAN)
+## Akses Odroid via Windows
+
+### Setting LAN Static (Digunakan untuk Mengakses Odroid via LAN)
 
 1. Buka **Network Connection** di Ubuntu.
 2. Klik tanda ‘+’ di pojok kiri bawah.
@@ -116,7 +118,7 @@
 
 ---
 
-## Cara Akses Odroid via Windows
+### Setting di Windows
 
 1. **Setting IP laptop** agar bisa mengakses Odroid, lakukan sebagai berikut:
 ![SettingIP](https://www.gigantika.co.id/wp-content/uploads/2022/08/image-6.png)
