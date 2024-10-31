@@ -1,4 +1,4 @@
-# Instalasi Ubuntu di Odroid XU-4
+# Instalasi Odroid XU-4
 
 ## Persiapan
 1. **Siapkan eMMC**
