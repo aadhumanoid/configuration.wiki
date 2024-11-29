@@ -282,10 +282,13 @@ Bisa install versi latest.
 
 `sudo apt-get install dphys-swapfile`
 
-`sudo nano /sbin/dphys-swapfile`
-![image](https://qengineering.eu/my_gallery/SwapMaxJetson.webp)
+`sudo nano /sbin/dphys-swapfile` 
+
+![image](https://github.com/user-attachments/assets/6c759af5-7f16-478c-8a7c-5f4c3cca9123)
+
 
 `sudo nano /etc/dphys-swapfile`
+
 ![image](https://qengineering.eu/my_gallery/SwapMaxJetsonPy2.webp)
 
 
@@ -301,6 +304,13 @@ check dengan `free -m` pastikan swap sudah lebih dari 4gb.
 `chmod +x ./OpenCV-4-6-0.sh`
 
 jalankan file `./OpenCV-4-6-0.sh`
+![IMG-20241129-WA0026](https://github.com/user-attachments/assets/88d4901c-60da-4de7-bb8d-9264a2bfc4a9)
+
+
+### Install Screen
+
+`sudo apt install screen`
+`screen -aS **masukkan nama screen**`
 
 ### Fix CV2 no found
 Cek import cv2 di python:
