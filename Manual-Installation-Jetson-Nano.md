@@ -1,4 +1,4 @@
-# INSTALL JETPACK (ubuntu18.04 untuk jetson)
+![image](https://ibb.co.com/djT13nw)# INSTALL JETPACK (ubuntu18.04 untuk jetson)
 
 Download MiniTool (Membersihkan Sd Card pada saat Install Ulang) : [minitool](https://partition-magic.id.uptodown.com/windows)
 
