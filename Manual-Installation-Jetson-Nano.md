@@ -134,7 +134,11 @@ sudo apt install python3.7-dev
 `pip3 install --upgrade pip`
 
 `python3 -m pip install --upgrade setuptools`
-![Error](https://ibb.co.com/djT13nw)
+
+<span style="color: orange;">[ERROR message]
+DEPRECATION: distro-info 0.18ubuntu0.18.04.1 has a non-standard version number.
+pip 24.1 will enforce this behaviour change. A possible replacement is to upgrad e to a newer version of distro-info or contact the author to suggest, that they r elease a version with a conforming version number. Discussion can be found at https://github.com/pypa/pip/issues/12063
+</span>
 
 
 Penyelesaian
