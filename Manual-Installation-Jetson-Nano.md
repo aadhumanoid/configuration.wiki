@@ -1,4 +1,4 @@
-![image](https://ibb.co.com/djT13nw)# INSTALL JETPACK (ubuntu18.04 untuk jetson)
+# INSTALL JETPACK (ubuntu18.04 untuk jetson)
 
 Download MiniTool (Membersihkan Sd Card pada saat Install Ulang) : [minitool](https://partition-magic.id.uptodown.com/windows)
 
@@ -135,22 +135,20 @@ sudo apt install python3.7-dev
 
 `python3 -m pip install --upgrade setuptools`
 
-<span style="color: orange;">[ERROR message]
-DEPRECATION: distro-info 0.18ubuntu0.18.04.1 has a non-standard version number.
-pip 24.1 will enforce this behaviour change. A possible replacement is to upgrad e to a newer version of distro-info or contact the author to suggest, that they r elease a version with a conforming version number. Discussion can be found at https://github.com/pypa/pip/issues/12063
-</span>
+![IMG-20241129-WA0021](https://github.com/user-attachments/assets/f5c52219-90f8-4934-a4ab-462b875f01a9)
+![IMG-20241129-WA0022](https://github.com/user-attachments/assets/d15506d9-b005-44a8-b87b-c0544cf87483)
 
 
-Penyelesaian
-
-`sudo apt-get update`
-
-`sudo apt-get upgrade distro-info`
-
-`python3 -m pip install --upgrade pip`
+Penyelesaian 
+```
+sudo apt-get update
+sudo apt-get upgrade distro-info
+python3 -m pip install --upgrade pip
+```
 
 
 `sudo apt-get install libsrtp2-dev`
+
 
 `pip3 install aiortc`
 
