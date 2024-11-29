@@ -134,6 +134,8 @@ sudo apt install python3.7-dev
 `pip3 install --upgrade pip`
 
 `python3 -m pip install --upgrade setuptools`
+![image](https://ibb.co.com/djT13nw)
+![image](https://ibb.co.com/jWPvjxx)
 
 
 Penyelesaian
