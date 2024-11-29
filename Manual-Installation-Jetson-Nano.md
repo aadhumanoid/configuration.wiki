@@ -135,11 +135,11 @@ sudo apt install python3.7-dev
 
 `python3 -m pip install --upgrade setuptools`
 
-'sudo apt-get update'
+`python3 -m pip install --upgrade setuptools`
 
-'sudo apt-get upgrade distro-info'
+`sudo apt-get update`
 
-'python3 -m pip install --upgrade pip'
+`sudo apt-get upgrade distro-info`
 
 `sudo apt-get install libsrtp2-dev`
 
