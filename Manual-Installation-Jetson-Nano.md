@@ -169,7 +169,10 @@ export PYTHONPATH=/home/pono/.local/lib/python3.7/site-packages/:$PYTHONPATH
 source ~/.bashrc
 pip3 install pycuda --user
 ```
+(ERROR !)
 
+`sudo apt update`
+`sudo apt install python3-pip`
 (warning dependency error) install dependency-nya juga kalau ada
 
 ### Numpy
