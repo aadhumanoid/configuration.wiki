@@ -133,7 +133,15 @@ sudo apt install python3.7-dev
 
 `pip3 install --upgrade pip`
 
-`python3 -m pip install --upgrade setuptools`
+`python3 -m pip install --upgrade setuptools` error
+
+penyelesaian 
+'sudo apt-get update'
+'sudo apt-get upgrade distro-info'
+
+perbaharui
+'python3 -m pip install --upgrade pip'
+
 
 `sudo apt-get install libsrtp2-dev`
 
