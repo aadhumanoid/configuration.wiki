@@ -133,6 +133,8 @@ sudo apt install python3.7-dev
 
 `pip3 install --upgrade pip`
 
+`sudo apt upgrade` -> update chrome jika bermasalah pada chrome
+
 `python3 -m pip install --upgrade setuptools`
 
 ![IMG-20241129-WA0021](https://github.com/user-attachments/assets/f5c52219-90f8-4934-a4ab-462b875f01a9)
