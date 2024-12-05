@@ -175,7 +175,7 @@ Kalau ada pacakage yang belum resolve bisa coba uninstall terus install lagi:
 Kalau masih belum bisa jalan terakhir build package from source terus install via wheel.
 
 ### install pycuda
-edit `~/.bashrc`
+edit `nano bashrc`
 ```
 export PATH=/usr/local/cuda-10.2/bin${PATH:+:${PATH}}
 export LD_LIBRARY_PATH=/usr/local/cuda-10.2/lib${LD_LIBRARY_PATH:+:${LD_LIBRARY_PATH}}
