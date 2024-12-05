@@ -3,7 +3,9 @@
 Download MiniTool (Membersihkan Sd Card pada saat Install Ulang) : [minitool](https://partition-magic.id.uptodown.com/windows)
 
 Jika SD card corrupt : Buka minitool -> Pilih disk SD Card -> Delete All Partition -> Yes , Apply , OK -> Create Partition (File System = exFAT)
+
 ![WhatsApp Image 2024-12-05 at 23 50 27_a1209769](https://github.com/user-attachments/assets/6258da6a-1361-4b51-acf7-e717044d883b)
+
 Ubah Partition size sesuai gambar -> Apply, OK
 
 Pakai Card Reader untuk membaca sd card di laptop -> Buka Minitool -> Klik Disk yang akan dibersihkan -> Dibagian Kiri Pilih "Delete All Partition" -> Lalu Klik Apply -> Pilih "Create Partition" 
@@ -13,6 +15,7 @@ Download jetpack 4.6.1:
 
 flash jetpack menggunakan balena etcher:
 [balena etcher](https://www.balena.io/etcher#download-etcher)
+
 
 Tancapkan sdcard jetson. pilih image jetpack. Pilih sdcard jetson di balena etcher dan pencet flash.
 
@@ -95,6 +98,8 @@ sudo apt-get update
 sudo apt install python3.7
 
 cd /usr/bin
+
+python3 --ver
 ```
 pastikan ada python3.7
 
@@ -112,6 +117,7 @@ sudo ln -s python3.7m python3m
 Pastikan link sudah benar
 
 ```
+cd /.
 sudo apt install python3-pip
 sudo apt remove python3-dev
 sudo apt install python3.7-dev
@@ -150,7 +156,9 @@ Penyelesaian
 sudo apt-get update
 sudo apt-get upgrade distro-info
 python3 -m pip install --upgrade pip
+
 ```
+Kalau muncul docker pilih cancel
 
 
 `sudo apt-get install libsrtp2-dev`
