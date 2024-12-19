@@ -83,14 +83,11 @@ bisa install cuda versi >= 11.
 
 Model DL terbaru hanya support untuk cuda >= 11.
 
-***
-
-#### Versi ubuntu
+> #### Versi ubuntu
 Untuk ubuntu versi >= 20 untested (kemungkinan ada package yang tidak support, perlu build from source) ros juga harus pakai noetic untuk ubuntu 20.04.
 
-***
 
-#### Versi ROS
+> #### Versi ROS
 **Currently support ROS Melodic** upgrade dari ROS Kinetic.
 
 ROS Noetic untested.
