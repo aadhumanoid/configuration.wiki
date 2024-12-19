@@ -634,20 +634,24 @@ Gunakan [notebook ini](https://colab.research.google.com/drive/1m-zB5pSirxxi1x-6
 
 Gunakan [notebook ini](https://colab.research.google.com/drive/14ZEBUVtNkUkM7LCWE6riJ_gpPiJPbwx3?usp=sharing) untuk generate file onnx. Kemudian download file onnx ke jetson.
 
-(sesuaikan akurasi target model `int8` atau `fp16`)
-(sesuaikan juga nama file)
+💡sesuaikan akurasi target model `int8` atau `fp16`. sesuaikan juga nama file
 
-Gunakan trtexec untuk generate file TRT:
+Gunakan trtexec untuk generate 
+
+💡 file TRT:
 `/usr/src/tensorrt/bin/trtexec --onnx=yolov7-tiny.onnx --saveEngine=yolov7-tiny-nms.trt --fp16`
 
-Jika pakai cuda >=11 bisa gunakan [repo Linaom1214](https://github.com/Linaom1214/tensorrt-python.git) untuk generate file TRT.
+> Jika pakai cuda >=11 bisa gunakan [repo Linaom1214](https://github.com/Linaom1214/tensorrt-python.git) untuk generate file TRT.
 
 # 11. Cara menjalankan Program
 ### Menghidupkan Robot
 
-`source devel/setup.bash`
+```
+source devel/setup.bash`
+roslaunch pycontroller walk.launch`
+```
 
-`roslaunch pycontroller walk.launch`
+***
 
 ### Action Editor atau motion
 
