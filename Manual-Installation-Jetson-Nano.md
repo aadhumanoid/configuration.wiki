@@ -497,12 +497,18 @@ Temukan opencr atau u2d2 ada di port apa
 `sudo udevadm info --name=/dev/ttyUSB0 --attribute-walk`
 
 Temukan idVendor dan idProduct yang paling atas dan catat.
+![WhatsApp Image 2024-12-19 at 23 06 16_6f0a4c3c](https://github.com/user-attachments/assets/1d1fbfec-2ecd-4888-9e72-06325d5e7958)
+
 
 `sudo touch /etc/udev/rules.d/10-anu.rules`
 
 `sudo nano /etc/udev/rules.d/10-anu.rules`
 
 Isi dengan baris berikut (sesuaikan idVendor dan idProduct):
+
+![WhatsApp Image 2024-12-19 at 23 06 44_d1f19a44](https://github.com/user-attachments/assets/6f53b382-c228-4ccf-9db5-d4fd758dc8b0)
+
+
 `ACTION=="add", ATTRS{idVendor}=="0403", ATTRS{idProduct}=="6014", SYMLINK+="ttyOPENCR", MODE="666", GROUP="dialout"`
 
 `sudo udevadm control --reload-rules && udevadm trigger`
