@@ -2,7 +2,7 @@
 
 Download MiniTool (Membersihkan Sd Card pada saat Install Ulang) : [minitool](https://partition-magic.id.uptodown.com/windows)
 
-⚠ **Jika SD card corrupt :**
+⚠ **Jika SD card corrupt :** ⚠
 
 Buka minitool -> Pilih disk SD Card -> Delete All Partition -> Yes , Apply , OK -> Create Partition (File System = exFAT)
 
@@ -30,8 +30,8 @@ Tancapkan monitor dan hidupkan jetson.
 Setup keyboard, timezone, user, dan juga expand filesystem.
 gunakan ukuran filesystem maksimal.
 
-⚠ ⚠ ⚠
-**Tolong pakai nama user `name` yaa**
+
+⚠ **Tolong pakai nama user `name` yaa** ⚠
 
 **ada 4 kolom, semua diisi `name`**
 name-desktop diganti `name@name` **WAJIB**
@@ -72,8 +72,8 @@ Jetpack terbaru untuk jetson nano adalah 4.6.
 ada cuda 10.2 dan TensorRT 8.2.
 Di python juga sudah terinstall tapi di versi python3.6. Pycuda hrus diinstall sendiri.
 
-⚠ ⚠ ⚠
-**Jangan coba install cuda versi >= 11 untuk jetson nano.**
+
+⚠ **Jangan coba install cuda versi >= 11 untuk jetson nano.** ⚠
 
 ***
 
@@ -96,9 +96,7 @@ ROS 2 untested/unexplored (perlu rebuild code).
 
 Butuh GCC/G++11 untuk current ROS.
 
-***
-
-#### Versi Python
+> #### Versi Python
 Gunakan python >= 3.7 karena AIORTC hanya support di versi >= 3.7
 AIORTC untuk streaming video dari jetson.
 
