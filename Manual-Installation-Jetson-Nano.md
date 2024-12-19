@@ -17,6 +17,8 @@ flash jetpack menggunakan balena etcher:
 [balena etcher](https://www.balena.io/etcher#download-etcher)
 
 
+
+
 Tancapkan sdcard jetson. pilih image jetpack. Pilih sdcard jetson di balena etcher dan pencet flash.
 
 Tancapkan sdcard yang sudah diflash ke jetson.
@@ -425,9 +427,9 @@ install semua yang dibutuhkan dengan
 
 `sudo apt install ros-melodic-tf`
 
-`sudo apt install ros-melodic-defusedxml`
+`pip3 install defusedxml`
 
-`sudo apt install ros-melodic-netifaces`
+`pip3 install netifaces`
 
 `nano ~/.bashrc`
 
@@ -507,3 +509,12 @@ Gunakan trtexec untuk generate file TRT:
 `/usr/src/tensorrt/bin/trtexec --onnx=yolov7-tiny.onnx --saveEngine=yolov7-tiny-nms.trt --fp16`
 
 Jika pakai cuda >=11 bisa gunakan [repo Linaom1214](https://github.com/Linaom1214/tensorrt-python.git) untuk generate file TRT.
+
+# Cara menjalankan Program
+### Menghidupkan Robot
+
+`roslaunch pycontroller walk.launch`
+
+### Action Editor atau motion
+
+`roslaunch op3_action_editor op3_action_editor.launch`
