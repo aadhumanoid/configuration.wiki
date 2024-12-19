@@ -127,7 +127,7 @@ sudo apt install python3.7
 cd /usr/bin
 python3 --ver
 ```
-pastikan ada python3.7
+🔎 pastikan ada python3.7
 
 
 ### Replace link python
@@ -140,7 +140,7 @@ sudo ln -s python3.7 python
 sudo ln -s python3.7 python3
 sudo ln -s python3.7m python3m
 ```
-Pastikan link sudah benar
+🔎 Pastikan link sudah benar
 
 ```
 cd /.
@@ -151,48 +151,47 @@ sudo apt install python3.7-dev
 
 
 ### install packages
-`sudo apt-get install nano`
+```
+sudo apt-get install nano
+sudo apt-get install libboost-all-dev -y
+sudo apt-get install python-numpy -y
+```
 
-`sudo apt-get install libboost-all-dev -y`
+```
+sudo apt-get install build-essential python-dev python-setuptools libboost-python-dev libboost-thread-dev -y
+sudo apt-get install libjpeg-dev zlib1g-dev libpython3.7-dev
+sudo apt-get install libavcodec-dev libavformat-dev libswscale-dev
+```
 
-`sudo apt-get install python-numpy -y`
-
-`sudo apt-get install build-essential python-dev python-setuptools libboost-python-dev libboost-thread-dev -y`
-
-`sudo apt-get install libjpeg-dev zlib1g-dev libpython3.7-dev`
-
-`sudo apt-get install libavcodec-dev libavformat-dev libswscale-dev`
-
-`pip3 install simple-pid`
-
-`pip3 install simple-websocket-server`
-
-`pip3 install --upgrade pip`
+```
+pip3 install simple-pid
+pip3 install simple-websocket-server
+pip3 install --upgrade pip
+```
 
 `sudo apt upgrade` -> update chrome jika bermasalah pada chrome
 
-`python3 -m pip install --upgrade setuptools`
+`python3 -m pip install --upgrade setuptools` ⚠ Akan terjadi error seperti ini ⚠
 
 ![IMG-20241129-WA0021](https://github.com/user-attachments/assets/f5c52219-90f8-4934-a4ab-462b875f01a9)
 ![IMG-20241129-WA0022](https://github.com/user-attachments/assets/d15506d9-b005-44a8-b87b-c0544cf87483)
 
 
-Penyelesaian 
+**Penyelesaian** 
 ```
 sudo apt-get update
 sudo apt-get upgrade distro-info
 python3 -m pip install --upgrade pip
 
 ```
-Kalau muncul docker pilih cancel
+⚠ Kalau muncul docker pilih cancel
 
+```
+sudo apt-get install libsrtp2-dev
+pip3 install aiortc
+```
 
-`sudo apt-get install libsrtp2-dev`
-
-
-`pip3 install aiortc`
-
-Kalau ada pacakage yang belum resolve bisa coba uninstall terus install lagi:
+⚠ Kalau ada pacakage yang belum resolve bisa coba uninstall terus install lagi:
 (Kemungkinan bisa karena sudah terinstall di python 3.6 dari default jetpack4.6)
 
 `sudo pip3 remove [package]`
