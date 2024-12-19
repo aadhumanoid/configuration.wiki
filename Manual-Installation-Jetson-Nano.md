@@ -27,6 +27,9 @@ gunakan ukuran filesystem maksimal.
 
 **Tolong pakai nama user name yaa**
 
+**ada 4 kolom, semua diisi `name`**
+name-desktop diganti `name@name` **WAJIB**
+
 
 ### POWER
 **Gunakan power mode overclock / MAXN / 10W**
@@ -317,32 +320,19 @@ check dengan `free -m` pastikan swap sudah lebih dari 4gb.
 `wget https://github.com/Qengineering/Install-OpenCV-Jetson-Nano/raw/main/OpenCV-4-6-0.sh`
 
 `chmod +x ./OpenCV-4-6-0.sh`
-
-jalankan file `./OpenCV-4-6-0.sh`
-![IMG-20241129-WA0026](https://github.com/user-attachments/assets/88d4901c-60da-4de7-bb8d-9264a2bfc4a9)
-
+`nano ./OpenCV-4-6.0.sh`
 
 ### Install Screen
 
 `sudo apt install screen`
 `screen -aS **masukkan nama screen**`
 
+jalankan file `./OpenCV-4-6-0.sh`
+![IMG-20241129-WA0026](https://github.com/user-attachments/assets/88d4901c-60da-4de7-bb8d-9264a2bfc4a9)
+
 ### Fix CV2 no found
 Cek import cv2 di python:
 Jalankan `import cv2`
-
-Jika unresolved:
-
-kemungkinan modul terinstall di `sites-packages` atau `dist-packages` yang salah.
-
-Cek `/usr/lib/python3.7/sites-packages` dan `/usr/local/libpython3.7/dist-packages`.
-
-bisa link atau move folder cv2 di lokasi python module yang benar.
-
-misal lokasi yang benar di `/usr/lib/python3.7/site-packages/cv2`:
-`ln -s /usr/lib/python3.7/site-packages/cv2 /usr/local/lib/python3.7/dist-packages/cv2`
-
-edit isi dari opencv diarahkan ke folder .local…./site-packages
 
 /usr/lib/python3/dist-packages
 
@@ -350,25 +340,32 @@ edit isi dari opencv diarahkan ke folder .local…./site-packages
 
 [Official docs](http://wiki.ros.org/melodic/Installation/Ubuntu)
 
-(download > 2GB)
 
-`sudo apt install curl`
 
+## Configure your Ubuntu repositories
+
+## Setup your sources.list
 `sudo sh -c 'echo "deb http://packages.ros.org/ros/ubuntu $(lsb_release -sc) main" > /etc/apt/sources.list.d/ros-latest.list'`
+
+## Set up your keys
+`sudo apt install curl # if you haven't already installed curl`
 `curl -s https://raw.githubusercontent.com/ros/rosdistro/master/ros.asc | sudo apt-key add -`
-`sudo apt-get update`
 
-Jika source tidak ditemukan atau offline bisa coba lewat mirror.
+## Installation
+`sudo apt update`
+`apt search ros-melodic`
 
-Pastikan juga repository enable multiverse, universe, dan restricted di `/etc/apt/sources.list`.
+## Environment setup
+`echo "source /opt/ros/melodic/setup.bash" >> ~/.bashrc`
+`source ~/.bashrc`
 
-`sudo apt install ros-melodic-desktop-full`
 `sudo apt install python-rosdep python-rosinstall python-rosinstall-generator python-wstool build-essential`
 `sudo apt install python-rosdep`
+`sudo rosdep init`
+`rosdep update`
+
 `pip3 install rospkg`
 `sudo apt install libncurses5-dev v4l-utils`
-
-`echo "source /opt/ros/melodic/setup.bash" >> ~/.bashrc`
 
 # SWITCH GCC/G++11
 ROS melodic butuh gccg++11
