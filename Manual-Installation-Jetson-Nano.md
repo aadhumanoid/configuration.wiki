@@ -445,6 +445,18 @@ Pastikan depan nya hanya name@name (tidak masuk folder)
 
 Lalu taruh file model (.trt) di dalam folder models
 
+```
+cd agen3/src/pycontroller/scripts 
+
+chmod +x walk.py 
+```
+
+```
+cd agen3/src/gamecontrol/scripts
+
+chmod +x main.py 
+```
+
 
 ### SETUP WEBSERVER
 `sudo apt install apache2`
