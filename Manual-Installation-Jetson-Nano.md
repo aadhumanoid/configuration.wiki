@@ -113,16 +113,18 @@ Next gen jetson aman untuk upgrade > 3.7.
 
 # INSTALL PYTHON 3.7
 ```
-
 sudo apt update
 sudo apt install software-properties-common
 sudo add-apt-repository ppa:deadsnakes/ppa
+```
 
+```
 sudo apt-get update
 sudo apt install python3.7
+```
 
+```
 cd /usr/bin
-
 python3 --ver
 ```
 pastikan ada python3.7
