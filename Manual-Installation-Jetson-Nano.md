@@ -445,6 +445,7 @@ Pastikan depan nya hanya name@name (tidak masuk folder)
 
 Lalu taruh file model (.trt) di dalam folder models
 
+
 ### SETUP WEBSERVER
 `sudo apt install apache2`
 
@@ -454,6 +455,9 @@ Edit apache2.conf:
 
 
 Download www dan tarus di workspace:
+
+`cd agen3`
+
 `chmod -R 777 www/`
 
 ```
@@ -464,7 +468,12 @@ Download www dan tarus di workspace:
 </Directory>
 ```
 Edit 000-default.conf:
+
 `sudo nano /etc/apache2/sites-available/000-default.conf`
+
+![WhatsApp Image 2024-12-19 at 22 51 01_a593a07b](https://github.com/user-attachments/assets/7d0e878b-9bff-4319-b1a2-5a4dc8f6004f)
+
+
 
 ```
         ServerAdmin webmaster@localhost
