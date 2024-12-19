@@ -179,7 +179,7 @@ edit `nano ~/.bashrc`
 ```
 export PATH=/usr/local/cuda-10.2/bin${PATH:+:${PATH}}
 export LD_LIBRARY_PATH=/usr/local/cuda-10.2/lib${LD_LIBRARY_PATH:+:${LD_LIBRARY_PATH}}
-export PYTHONPATH=/home/pono/.local/lib/python3.7/site-packages/:$PYTHONPATH
+export PYTHONPATH=/home/nameo/.local/lib/python3.7/site-packages/:$PYTHONPATH
 ```
 
 ```
@@ -204,7 +204,8 @@ pip3 install numpy==1.21.6
 JTOP untuk monitoring resource.
 
 `sudo -H pip3 install -U jetson-stats`
-`sudo reboot`
+robot 1 -> `sudo reboot`
+sudo init 0 -> jika lampu kuning mati -> matikan power jetson -> hidupkan kembali 
 
 Jalankan jtop:
 `jtop`
