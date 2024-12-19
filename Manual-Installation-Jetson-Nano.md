@@ -15,10 +15,12 @@ Ubah Partition size sesuai gambar -> Apply, OK
 
 Pakai Card Reader untuk membaca sd card di laptop -> Buka Minitool -> Klik Disk yang akan dibersihkan -> Dibagian Kiri Pilih "Delete All Partition" -> Lalu Klik Apply -> Pilih "Create Partition" 
 
-**Download jetpack 4.6.1:**
+
+💡  **Download jetpack 4.6.1:**
 [jetpack](https://developer.nvidia.com/embedded/l4t/r32_release_v7.1/jp_4.6.1_b110_sd_card/jeston_nano/jetson-nano-jp461-sd-card-image.zip)
 
-**flash jetpack menggunakan balena etcher:**
+
+💡  **flash jetpack menggunakan balena etcher:**
 [balena etcher](https://www.balena.io/etcher#download-etcher)
 
 
@@ -111,7 +113,7 @@ Next gen jetson aman untuk upgrade > 3.7.
 [torch 1.10.0 py37 cuda10.2](https://drive.google.com/file/d/1nmLyLR_EMVfGUZqq6ma-RDbW0EjEPF5F/view?usp=sharing)
 [tensorrt 8.2.1.8 py37 cuda 10.2](https://drive.google.com/file/d/1Cc68L5vhlNStPMMSiDrk3JUuIKCzGFKH/view?usp=sharing)
 
-# INSTALL PYTHON 3.7
+# 2. INSTALL PYTHON 3.7
 ```
 sudo apt update
 sudo apt install software-properties-common
@@ -127,7 +129,7 @@ sudo apt install python3.7
 cd /usr/bin
 python3 --ver
 ```
-🔎 pastikan ada python3.7
+💡 pastikan ada python3.7
 
 ***
 
@@ -141,7 +143,7 @@ sudo ln -s python3.7 python
 sudo ln -s python3.7 python3
 sudo ln -s python3.7m python3m
 ```
-🔎 Pastikan link sudah benar
+💡 Pastikan link sudah benar
 
 ```
 cd /.
@@ -187,7 +189,7 @@ python3 -m pip install --upgrade pip
 
 ```
 
-🔎 Kalau muncul docker pilih cancel
+💡 Kalau muncul docker pilih cancel
 
 ```
 sudo apt-get install libsrtp2-dev
@@ -195,7 +197,7 @@ pip3 install aiortc
 ```
 
 
-🔎 Kalau ada pacakage yang belum resolve bisa coba uninstall terus install lagi:
+💡 Kalau ada pacakage yang belum resolve bisa coba uninstall terus install lagi:
 (Kemungkinan bisa karena sudah terinstall di python 3.6 dari default jetpack4.6)
 
 `sudo pip3 remove [package]`
@@ -203,7 +205,7 @@ pip3 install aiortc
 `sudo pip3 install [package]`
 
 
-🔎 Kalau masih belum bisa jalan terakhir build package from source terus install via wheel.
+💡 Kalau masih belum bisa jalan terakhir build package from source terus install via wheel.
 
 ***
 
@@ -235,7 +237,7 @@ pip3 install pycuda --user
 
 ### Numpy
 
-🔎 Gunakan numpy versi 1.21.6 atau build torch sendiri.
+💡 Gunakan numpy versi 1.21.6 atau build torch sendiri.
 
 ```
 pip3 install numpy==1.21.6
@@ -252,21 +254,19 @@ robot 1 -> `sudo reboot`
 
 `sudo init 0` -> jika lampu kuning mati -> matikan power jetson -> hidupkan kembali 
 
-Jalankan jtop:
-
-`jtop`
+Jalankan jtop: `jtop`
 
 ***
 
 ### Fix apt python header
 
-🔎 Karena upgrade ke versi 3.7. Apt tetap pakai 3.6. Versi 3.6 Jangan dihapus.
+💡 Karena upgrade ke versi 3.7. Apt tetap pakai 3.6. Versi 3.6 Jangan dihapus.
 
 Edit `add-apt-repositories`:
 
 `sudo nano /usr/bin/add-apt-repository`
 
-🔎 ganti baris pertama **python3** ke **python3.6**
+💡 ganti baris pertama **python3** ke **python3.6**
 
 ```
 #!/usr/bin/python3.6
@@ -279,28 +279,37 @@ import re
 import sys
 ```
 
-# Install TensorRT
+#3. Install TensorRT
 TensorRT sudah terinstall (8.2 GA), Gunakan TensorRT yang paling tinggi tapi support cuda 10.2
 
-Karena upgrade ke python versi 3.7 maka harus install TensorRT untuk Python3.7. Gunakan Wheel ini:
+Karena upgrade ke python versi 3.7 maka harus install TensorRT untuk Python3.7. 
 
+💡 Gunakan Wheel ini:
 [tensorrt 8.2.1.8 py37 cuda 10.2](https://drive.google.com/file/d/1Cc68L5vhlNStPMMSiDrk3JUuIKCzGFKH/view?usp=sharing)
 
 Install Wheel:
 `pip3 install [file wheel]`
 
+***
+
 ### Build from source
 [Docs official](https://github.com/NVIDIA/TensorRT/tree/release/8.2/python#readme)
 
-Bila butuh versi custom bisa clone repository pada branch release8.2 secara recursive (clone berserta subrepo).
+
+💡  Bila butuh versi custom bisa clone repository pada branch release8.2 secara recursive (clone berserta subrepo).
 
 (sesuaikan nama branch)
+
 `git clone --depth 1 --branch 8.2.1 https://github.com/NVIDIA/TensorRT.git TensorRT`
 
-`cd TensorRT`
-`git submodule update --init --recursive`
+```
+cd TensorRT
+git submodule update --init --recursive`]
 
-Ikuti langkah [Docs official](https://github.com/NVIDIA/TensorRT/tree/release/8.2/python#readme)
+```
+
+
+💡 Ikuti langkah [Docs official](https://github.com/NVIDIA/TensorRT/tree/release/8.2/python#readme)
 
 Build nya disamain kayak tempat github.com
 Terus di lihat adalah file yang gak ke clone, terus di clone manual
@@ -311,31 +320,38 @@ pyconfig dari yang mana aja boleh
 # Install Torch
 Harus pakai versi < 2.0, lebih butuh cuda versi > 11. (currently impossible).
 
-Pakai setuptools versi `setuptools==58.3.0` lebih tinggi ada error version.
+
+💡 Pakai setuptools versi `setuptools==58.3.0` lebih tinggi ada error version.
+
+***
 
 ##### Install Dependecy :
-`sudo apt-get install python3-pip libjpeg-dev libopenblas-dev libopenmpi-dev libomp-dev`
 
-`sudo -H pip3 install future`
+```
+sudo apt-get install python3-pip libjpeg-dev libopenblas-dev libopenmpi-dev libomp-dev
+sudo -H pip3 install future
+sudo pip3 install -U --user wheel mock pillow
+sudo -H pip3 install testresources
+sudo -H pip3 install setuptools==58.3.0
+sudo -H pip3 install Cython
+```
 
-`sudo pip3 install -U --user wheel mock pillow`
-
-`sudo -H pip3 install testresources`
-
-`sudo -H pip3 install setuptools==58.3.0`
-
-`sudo -H pip3 install Cython`
+***
 
 ##### Download wheel torch sesuai dengan versi python :
 
 [torch 1.10.0 py37 cuda10.2](https://drive.google.com/file/d/1nmLyLR_EMVfGUZqq6ma-RDbW0EjEPF5F/view?usp=sharing)
 
-pakai wget atau gdown atau copas lewat ftpclient:
+
+💡  pakai wget atau gdown atau copas lewat ftpclient:
+
 `wget [link ke download wheel]`
 
+***
 
 ##### Install PyTorch wheel :
 Contoh command install pytorch: (sesuaikan nama file wheel)
+
 `sudo -H pip3 install torch-1.10.0a0+git36449ea-cp37-cp37m-linux_aarch64.whl`
 
 # Install OPENCV
