@@ -50,14 +50,20 @@ Jangan Pakai sumber USB, ganti pakai DC 5V jack. (Janlup short jumper J48).
 
 Gunanakan GPIO, in-case power via DC jack rusak.
 
-#### FAN
+***
+
+### FAN
 Perlu gunakan fan, power fan bisa ambil lewat gpio atau pin cpu fan (**liat dokumentasi cpu fan dulu** kalau mau pakai pin cpu fan).
+
+***
 
 ### Camera
 
 Gunakan CSI/MIPI Camera seperti raspi camera v2.
 Exposure time / shutter speed harus diset rendah agar gambar tidak blur. 
 Pastikan kabel camera tidak terbalik. Gunakan pin cam0 atau cam1.
+
+***
 
 ### CUDA
 Gunakan versi dari jetpack. Jetson nano max di versi 10.2. Sudah tidak support versi >= 11. 
@@ -66,7 +72,10 @@ Jetpack terbaru untuk jetson nano adalah 4.6.
 ada cuda 10.2 dan TensorRT 8.2.
 Di python juga sudah terinstall tapi di versi python3.6. Pycuda hrus diinstall sendiri.
 
+⚠ ⚠ ⚠
 **Jangan coba install cuda versi >= 11 untuk jetson nano.**
+
+***
 
 ### Upgrade
 Jika sudah pakai jetson ORIN atau XAVIER bisa pakai jetpack versi >= 5.
@@ -74,9 +83,12 @@ bisa install cuda versi >= 11.
 
 Model DL terbaru hanya support untuk cuda >= 11.
 
+***
 
 #### Versi ubuntu
 Untuk ubuntu versi >= 20 untested (kemungkinan ada package yang tidak support, perlu build from source) ros juga harus pakai noetic untuk ubuntu 20.04.
+
+***
 
 #### Versi ROS
 **Currently support ROS Melodic** upgrade dari ROS Kinetic.
@@ -87,6 +99,8 @@ ROS 2 untested/unexplored (perlu rebuild code).
 
 Butuh GCC/G++11 untuk current ROS.
 
+***
+
 #### Versi Python
 Gunakan python >= 3.7 karena AIORTC hanya support di versi >= 3.7
 AIORTC untuk streaming video dari jetson.
@@ -94,6 +108,8 @@ AIORTC untuk streaming video dari jetson.
 Untuk jetson nano bisa pakai versi lebih tinggi tetapi harus build package torch, tensorrt, aiortc sendiri pakai wheel.
 
 Next gen jetson aman untuk upgrade > 3.7. 
+
+***
 
 ### Downlaod wheels:
 
