@@ -409,7 +409,13 @@ Sesuaikan nama user:
 
 `git clone ...`
 
+`cd agen3`(masuk ke folder yang di clone)
+
+`rm -rf build devel`
+
 `catkin_make`
+
+(keluar folder)
 
 install semua yang dibutuhkan dengan 
 
