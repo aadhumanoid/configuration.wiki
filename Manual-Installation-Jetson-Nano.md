@@ -325,7 +325,7 @@ Harus pakai versi < 2.0, lebih butuh cuda versi > 11. (currently impossible).
 
 ***
 
-##### Install Dependecy :
+### Install Dependecy :
 
 ```
 sudo apt-get install python3-pip libjpeg-dev libopenblas-dev libopenmpi-dev libomp-dev
@@ -338,7 +338,7 @@ sudo -H pip3 install Cython
 
 ***
 
-##### Download wheel torch sesuai dengan versi python :
+### Download wheel torch sesuai dengan versi python :
 
 [torch 1.10.0 py37 cuda10.2](https://drive.google.com/file/d/1nmLyLR_EMVfGUZqq6ma-RDbW0EjEPF5F/view?usp=sharing)
 
@@ -349,10 +349,11 @@ sudo -H pip3 install Cython
 
 ***
 
-##### Install PyTorch wheel :
+### Install PyTorch wheel :
 Contoh command install pytorch: (sesuaikan nama file wheel)
 
 `sudo -H pip3 install torch-1.10.0a0+git36449ea-cp37-cp37m-linux_aarch64.whl`
+
 
 # Install OPENCV
 [referensi docs](https://qengineering.eu/install-opencv-4.5-on-jetson-nano.html)
