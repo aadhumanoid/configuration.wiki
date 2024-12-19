@@ -525,6 +525,4 @@ Jika pakai cuda >=11 bisa gunakan [repo Linaom1214](https://github.com/Linaom121
 
 ### Action Editor atau motion
 
-`roslaunch op3_action_editor`
-
-`op3_action_editor.launch`
+`roslaunch op3_action_editor op3_action_editor.launch`
