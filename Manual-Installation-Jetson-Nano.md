@@ -439,6 +439,12 @@ source /home/name/agen3/devel/setup.sh
 
 `source ~/.bashrc`
 
+Pastikan depan nya hanya name@name (tidak masuk folder)
+
+`mkdir models`
+
+Lalu taruh file model (.trt) di dalam folder models
+
 ### SETUP WEBSERVER
 `sudo apt install apache2`
 
