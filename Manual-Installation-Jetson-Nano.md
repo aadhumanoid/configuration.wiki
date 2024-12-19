@@ -279,7 +279,7 @@ import re
 import sys
 ```
 
-#3. INSTALL TENSORRT
+# 3. INSTALL TENSORRT
 TensorRT sudah terinstall (8.2 GA), Gunakan TensorRT yang paling tinggi tapi support cuda 10.2
 
 Karena upgrade ke python versi 3.7 maka harus install TensorRT untuk Python3.7. 
@@ -317,7 +317,7 @@ Ada beberapa path di dalam build.sh juga yang di ubah
 Onnx protobuf
 pyconfig dari yang mana aja boleh
 
-#4. INSTALL TORCH
+# 4. INSTALL TORCH
 Harus pakai versi < 2.0, lebih butuh cuda versi > 11. (currently impossible).
 
 
@@ -355,7 +355,7 @@ Contoh command install pytorch: (sesuaikan nama file wheel)
 `sudo -H pip3 install torch-1.10.0a0+git36449ea-cp37-cp37m-linux_aarch64.whl`
 
 
-#3. INSTALL OPENCV
+# 5. INSTALL OPENCV
 [referensi docs](https://qengineering.eu/install-opencv-4.5-on-jetson-nano.html)
 
 
@@ -416,7 +416,7 @@ import cv2
 /usr/lib/python3/dist-packages
 ```
 
-#4. INSTALLROS
+# 6. INSTALLROS
 
 [Official docs](http://wiki.ros.org/melodic/Installation/Ubuntu)
 
@@ -461,7 +461,7 @@ pip3 install rospkg
 sudo apt install libncurses5-dev v4l-utils
 ```
 
-#5. SWITCH GCC/G++11
+# 7. SWITCH GCC/G++11
 ROS melodic butuh gccg++11
 
 ***
@@ -486,7 +486,7 @@ sudo ln -s /usr/bin/gcc-11 /usr/bin/gcc
 sudo ln -s /usr/bin/g++-11 /usr/bin/g++
 ```
 
-#6. SETUP WORKSPACE
+# 8. SETUP WORKSPACE
 
 Sesuaikan nama user:
 
@@ -590,7 +590,7 @@ chmod -R 777 www/
 
 `sudo service apache2 restart`
 
-#7. PERSISTENCE USB-port
+# 9. PERSISTENCE USB-port
 
 [referensi docs](https://inegm.medium.com/persistent-names-for-usb-serial-devices-in-linux-dev-ttyusbx-dev-custom-name-fd49b5db9af1)
 
@@ -621,7 +621,7 @@ Isi dengan baris berikut (sesuaikan idVendor dan idProduct):
 
 `sudo reboot`
 
-#8. Build Model
+# 10. Build Model
 
 Gunakan [labelimg](https://github.com/heartexlabs/labelImg) untuk labeling. Min 2K dataset.
 
@@ -639,7 +639,7 @@ Gunakan trtexec untuk generate file TRT:
 
 Jika pakai cuda >=11 bisa gunakan [repo Linaom1214](https://github.com/Linaom1214/tensorrt-python.git) untuk generate file TRT.
 
-#9. Cara menjalankan Program
+# 11. Cara menjalankan Program
 ### Menghidupkan Robot
 
 `source devel/setup.bash`
