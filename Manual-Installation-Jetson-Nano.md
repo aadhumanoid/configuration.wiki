@@ -355,7 +355,7 @@ Contoh command install pytorch: (sesuaikan nama file wheel)
 `sudo -H pip3 install torch-1.10.0a0+git36449ea-cp37-cp37m-linux_aarch64.whl`
 
 
-# INSTALL OPENCV
+#3. INSTALL OPENCV
 [referensi docs](https://qengineering.eu/install-opencv-4.5-on-jetson-nano.html)
 
 
@@ -416,7 +416,7 @@ import cv2
 /usr/lib/python3/dist-packages
 ```
 
-# Install ROS
+#4. INSTALLROS
 
 [Official docs](http://wiki.ros.org/melodic/Installation/Ubuntu)
 
@@ -461,7 +461,7 @@ pip3 install rospkg
 sudo apt install libncurses5-dev v4l-utils
 ```
 
-# SWITCH GCC/G++11
+#5. SWITCH GCC/G++11
 ROS melodic butuh gccg++11
 
 ***
@@ -486,52 +486,48 @@ sudo ln -s /usr/bin/gcc-11 /usr/bin/gcc
 sudo ln -s /usr/bin/g++-11 /usr/bin/g++
 ```
 
-# Setup workspace
+#6. SETUP WORKSPACE
 
 Sesuaikan nama user:
 
-`sudo bash -c 'echo "@name - rtprio 99" > /etc/security/limits.d/robotis-rtprio.conf'`
-
-`sudo gpasswd -a name dialout`
-
-`sudo usermod -aG dialout name`
+```
+sudo bash -c 'echo "@name - rtprio 99" > /etc/security/limits.d/robotis-rtprio.conf'
+sudo gpasswd -a name dialout
+sudo usermod -aG dialout name
+```
 
 `git clone ...`
 
-`cd agen3`(masuk ke folder yang di clone)
+```
+cd agen3`(masuk ke folder yang di clone)
+rm -rf build devel
+catkin_make
+```
 
-`rm -rf build devel`
+(keluar folder) cd../
 
-`catkin_make`
+💡 install semua yang dibutuhkan dengan 👍 
 
-(keluar folder)
+```
+sudo apt install python3-rospkg
+sudo apt install ros-melodic-rospy
+sudo apt install ros-melodic-tf
+```
 
-install semua yang dibutuhkan dengan 
-
-`sudo apt install python3-rospkg`
-
-`sudo apt install ros-melodic-rospy`
-
-`sudo apt install ros-melodic-tf`
-
-`pip3 install defusedxml`
-
-`pip3 install netifaces`
+```
+pip3 install defusedxml
+pip3 install netifaces
+```
 
 ![WhatsApp Image 2024-12-19 at 23 37 43_2ce117af](https://github.com/user-attachments/assets/700309b6-e101-4a20-b6e4-2c0bc0dacf92)
 
-` pip3 install websockets `
-
-
-`nano ~/.bashrc`
-
 ```
+pip3 install websockets 
+nano ~/.bashrc
 source /home/name/agen3/devel/setup.sh
+source ~/.bashrc
 ```
-
-`source ~/.bashrc`
-
-Pastikan depan nya hanya name@name (tidak masuk folder)
+💡Pastikan depan nya hanya name@name (tidak masuk folder)
 
 `mkdir models`
 
@@ -549,20 +545,23 @@ cd agen3/src/gamecontrol/scripts
 chmod +x main.py 
 ```
 
+***
 
-### SETUP WEBSERVER
-`sudo apt install apache2`
+### Setup Webserver
 
-Edit apache2.conf:
-`sudo nano /etc/apache2/apache2.conf`
-![WhatsApp Image 2024-12-19 at 22 48 20_ed81670e](https://github.com/user-attachments/assets/b21dace1-b3c2-47a2-afa2-b9514e80428f)
+```
+sudo apt install apache2
+sudo nano /etc/apache2/apache2.conf
+```
+![image](https://github.com/user-attachments/assets/ac3ee6ef-0df3-40ec-8339-94e9acf1c434)
 
 
-Download www dan tarus di workspace:
+💡 Download www dan tarus di workspace:
 
-`cd agen3`
-
-`chmod -R 777 www/`
+```
+cd agen3
+chmod -R 777 www/
+```
 
 ```
 <Directory /home/name/agen3/www>     # EDIT BARIS INI (SESUAIKAN NAMA USER)
@@ -571,11 +570,12 @@ Download www dan tarus di workspace:
         Require all granted
 </Directory>
 ```
-Edit 000-default.conf:
+
+💡 Edit 000-default.conf:
 
 `sudo nano /etc/apache2/sites-available/000-default.conf`
 
-![WhatsApp Image 2024-12-19 at 22 51 01_a593a07b](https://github.com/user-attachments/assets/7d0e878b-9bff-4319-b1a2-5a4dc8f6004f)
+![image](https://github.com/user-attachments/assets/7912d81d-f9a9-4a77-8028-55f860c386e2)
 
 
 
@@ -585,10 +585,12 @@ Edit 000-default.conf:
 
         # Available loglevels: trace8, ..., trace1, debug, info, notice, warn,
 ```
-Restart service:
+
+💡Restart service:
+
 `sudo service apache2 restart`
 
-# Persistence USB-port
+#7. PERSISTENCE USB-port
 
 [referensi docs](https://inegm.medium.com/persistent-names-for-usb-serial-devices-in-linux-dev-ttyusbx-dev-custom-name-fd49b5db9af1)
 
@@ -619,7 +621,7 @@ Isi dengan baris berikut (sesuaikan idVendor dan idProduct):
 
 `sudo reboot`
 
-# Build Model
+#8. Build Model
 
 Gunakan [labelimg](https://github.com/heartexlabs/labelImg) untuk labeling. Min 2K dataset.
 
@@ -637,7 +639,7 @@ Gunakan trtexec untuk generate file TRT:
 
 Jika pakai cuda >=11 bisa gunakan [repo Linaom1214](https://github.com/Linaom1214/tensorrt-python.git) untuk generate file TRT.
 
-# Cara menjalankan Program
+#9. Cara menjalankan Program
 ### Menghidupkan Robot
 
 `source devel/setup.bash`
