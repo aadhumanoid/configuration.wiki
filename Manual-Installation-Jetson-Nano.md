@@ -129,6 +129,7 @@ python3 --ver
 ```
 🔎 pastikan ada python3.7
 
+***
 
 ### Replace link python
 ```
@@ -149,6 +150,7 @@ sudo apt remove python3-dev
 sudo apt install python3.7-dev
 ```
 
+***
 
 ### install packages
 ```
@@ -184,20 +186,24 @@ sudo apt-get upgrade distro-info
 python3 -m pip install --upgrade pip
 
 ```
-⚠ Kalau muncul docker pilih cancel
+
+🔎 Kalau muncul docker pilih cancel
 
 ```
 sudo apt-get install libsrtp2-dev
 pip3 install aiortc
 ```
 
-⚠ Kalau ada pacakage yang belum resolve bisa coba uninstall terus install lagi:
+
+🔎 Kalau ada pacakage yang belum resolve bisa coba uninstall terus install lagi:
 (Kemungkinan bisa karena sudah terinstall di python 3.6 dari default jetpack4.6)
 
 `sudo pip3 remove [package]`
+
 `sudo pip3 install [package]`
 
-Kalau masih belum bisa jalan terakhir build package from source terus install via wheel.
+
+🔎 Kalau masih belum bisa jalan terakhir build package from source terus install via wheel.
 
 ### install pycuda
 edit `nano ~/.bashrc`
