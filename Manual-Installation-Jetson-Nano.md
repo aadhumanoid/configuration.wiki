@@ -2,7 +2,7 @@
 
 Download MiniTool (Membersihkan Sd Card pada saat Install Ulang) : [minitool](https://partition-magic.id.uptodown.com/windows)
 
-**⚠ Jika SD card corrupt : **
+⚠ **Jika SD card corrupt : **
 
 Buka minitool -> Pilih disk SD Card -> Delete All Partition -> Yes , Apply , OK -> Create Partition (File System = exFAT)
 
