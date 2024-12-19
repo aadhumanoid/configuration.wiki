@@ -279,7 +279,7 @@ import re
 import sys
 ```
 
-#3. Install TensorRT
+#3. INSTALL TENSORRT
 TensorRT sudah terinstall (8.2 GA), Gunakan TensorRT yang paling tinggi tapi support cuda 10.2
 
 Karena upgrade ke python versi 3.7 maka harus install TensorRT untuk Python3.7. 
@@ -317,7 +317,7 @@ Ada beberapa path di dalam build.sh juga yang di ubah
 Onnx protobuf
 pyconfig dari yang mana aja boleh
 
-# Install Torch
+#4. INSTALL TORCH
 Harus pakai versi < 2.0, lebih butuh cuda versi > 11. (currently impossible).
 
 
@@ -355,7 +355,7 @@ Contoh command install pytorch: (sesuaikan nama file wheel)
 `sudo -H pip3 install torch-1.10.0a0+git36449ea-cp37-cp37m-linux_aarch64.whl`
 
 
-# Install OPENCV
+# INSTALL OPENCV
 [referensi docs](https://qengineering.eu/install-opencv-4.5-on-jetson-nano.html)
 
 **Harus install from source agar gpu accelerated.**
@@ -377,29 +377,43 @@ Bisa install versi latest.
 
 `sudo reboot`
 
-check dengan `free -m` pastikan swap sudah lebih dari 4gb.
+💡check dengan `free -m` pastikan swap sudah lebih dari 4gb.
+
+***
 
 ### Download install.sh dari QEngineer
 (sesuaikan versi)
 
-`wget https://github.com/Qengineering/Install-OpenCV-Jetson-Nano/raw/main/OpenCV-4-6-0.sh`
+```
+wget https://github.com/Qengineering/Install-OpenCV-Jetson-Nano/raw/main/OpenCV-4-6-0.sh
+chmod +x ./OpenCV-4-6-0.sh
+nano ./OpenCV-4-6.0.sh
+```
 
-`chmod +x ./OpenCV-4-6-0.sh`
-`nano ./OpenCV-4-6.0.sh`
+***
 
 ### Install Screen
 
-`sudo apt install screen`
-`screen -aS **masukkan nama screen**`
+```
+sudo apt install screen
+screen -aS **masukkan nama screen**
+```
 
 jalankan file `./OpenCV-4-6-0.sh`
+
 ![IMG-20241129-WA0026](https://github.com/user-attachments/assets/88d4901c-60da-4de7-bb8d-9264a2bfc4a9)
 
-### Fix CV2 no found
-Cek import cv2 di python:
-Jalankan `import cv2`
+***
 
+### Fix CV2 no found
+💡 Cek import cv2 di python:
+
+Jalankan 
+
+```
+import cv2
 /usr/lib/python3/dist-packages
+```
 
 # Install ROS
 
