@@ -444,6 +444,8 @@ source /home/name/agen3/devel/setup.sh
 
 Edit apache2.conf:
 `sudo nano /etc/apache2/apache2.conf`
+![WhatsApp Image 2024-12-19 at 22 48 20_ed81670e](https://github.com/user-attachments/assets/b21dace1-b3c2-47a2-afa2-b9514e80428f)
+
 
 Download www dan tarus di workspace:
 `chmod -R 777 www/`
