@@ -1,8 +1,13 @@
-# INSTALL JETPACK (ubuntu18.04 untuk jetson)
+## INSTALL JETPACK (ubuntu18.04 untuk jetson)
 
 Download MiniTool (Membersihkan Sd Card pada saat Install Ulang) : [minitool](https://partition-magic.id.uptodown.com/windows)
 
-Jika SD card corrupt : Buka minitool -> Pilih disk SD Card -> Delete All Partition -> Yes , Apply , OK -> Create Partition (File System = exFAT)
+**⚠ Jika SD card corrupt : **
+Buka minitool -> Pilih disk SD Card -> Delete All Partition -> Yes , Apply , OK -> Create Partition (File System = exFAT)
+
+
+***
+
 
 ![WhatsApp Image 2024-12-05 at 23 50 27_a1209769](https://github.com/user-attachments/assets/6258da6a-1361-4b51-acf7-e717044d883b)
 
