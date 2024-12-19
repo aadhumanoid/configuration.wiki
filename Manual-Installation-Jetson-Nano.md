@@ -152,7 +152,7 @@ sudo apt install python3.7-dev
 
 ***
 
-### install packages
+### Install packages
 ```
 sudo apt-get install nano
 sudo apt-get install libboost-all-dev -y
@@ -179,7 +179,7 @@ pip3 install --upgrade pip
 ![IMG-20241129-WA0022](https://github.com/user-attachments/assets/d15506d9-b005-44a8-b87b-c0544cf87483)
 
 
-**Penyelesaian** 
+> Penyelesaian
 ```
 sudo apt-get update
 sudo apt-get upgrade distro-info
@@ -205,8 +205,12 @@ pip3 install aiortc
 
 🔎 Kalau masih belum bisa jalan terakhir build package from source terus install via wheel.
 
-### install pycuda
-edit `nano ~/.bashrc`
+***
+
+### Install pycuda
+
+edit file `nano ~/.bashrc`
+copy code dibawah ini kedalam file, jangan lupa save
 ```
 export PATH=/usr/local/cuda-10.2/bin${PATH:+:${PATH}}
 export LD_LIBRARY_PATH=/usr/local/cuda-10.2/lib${LD_LIBRARY_PATH:+:${LD_LIBRARY_PATH}}
@@ -217,37 +221,53 @@ export PYTHONPATH=/home/nameo/.local/lib/python3.7/site-packages/:$PYTHONPATH
 source ~/.bashrc
 pip3 install pycuda --user
 ```
-(ERROR !)
+⚠ ERROR akan terjadi ⚠
+
+> Penyelesaian
 
 `sudo apt update`
+
 `sudo apt install python3-pip`
+
 (warning dependency error) install dependency-nya juga kalau ada
 
+***
+
 ### Numpy
-Gunakan numpy versi 1.21.6 atau build torch sendiri.
+
+🔎 Gunakan numpy versi 1.21.6 atau build torch sendiri.
 
 ```
 pip3 install numpy==1.21.6
 ```
 
+***
 
 ### Install JTOP
 JTOP untuk monitoring resource.
 
 `sudo -H pip3 install -U jetson-stats`
+
 robot 1 -> `sudo reboot`
-sudo init 0 -> jika lampu kuning mati -> matikan power jetson -> hidupkan kembali 
+
+`sudo init 0` -> jika lampu kuning mati -> matikan power jetson -> hidupkan kembali 
 
 Jalankan jtop:
+
 `jtop`
 
+***
+
 ### Fix apt python header
-Karena upgrade ke versi 3.7. Apt tetap pakai 3.6. Versi 3.6 Jangan dihapus.
+
+🔎 Karena upgrade ke versi 3.7. Apt tetap pakai 3.6. Versi 3.6 Jangan dihapus.
+
 Edit `add-apt-repositories`:
 
 `sudo nano /usr/bin/add-apt-repository`
 
-ganti baris pertama python3 ke python3.6
+🔎 ganti baris pertama **python3** ke **python3.6**
+
 ```
 #!/usr/bin/python3.6
 
