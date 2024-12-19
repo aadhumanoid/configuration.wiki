@@ -1,4 +1,4 @@
-## INSTALL JETPACK (ubuntu18.04 untuk jetson)
+### 1. INSTALL JETPACK (ubuntu18.04 untuk jetson)
 
 Download MiniTool (Membersihkan Sd Card pada saat Install Ulang) : [minitool](https://partition-magic.id.uptodown.com/windows)
 
@@ -9,20 +9,17 @@ Buka minitool -> Pilih disk SD Card -> Delete All Partition -> Yes , Apply , OK 
 
 ***
 
+Ubah Partition size sesuai gambar -> Apply, OK
 
 ![WhatsApp Image 2024-12-05 at 23 50 27_a1209769](https://github.com/user-attachments/assets/6258da6a-1361-4b51-acf7-e717044d883b)
 
-Ubah Partition size sesuai gambar -> Apply, OK
-
 Pakai Card Reader untuk membaca sd card di laptop -> Buka Minitool -> Klik Disk yang akan dibersihkan -> Dibagian Kiri Pilih "Delete All Partition" -> Lalu Klik Apply -> Pilih "Create Partition" 
 
-Download jetpack 4.6.1:
+**Download jetpack 4.6.1:**
 [jetpack](https://developer.nvidia.com/embedded/l4t/r32_release_v7.1/jp_4.6.1_b110_sd_card/jeston_nano/jetson-nano-jp461-sd-card-image.zip)
 
-flash jetpack menggunakan balena etcher:
+**flash jetpack menggunakan balena etcher:**
 [balena etcher](https://www.balena.io/etcher#download-etcher)
-
-
 
 
 Tancapkan sdcard jetson. pilih image jetpack. Pilih sdcard jetson di balena etcher dan pencet flash.
@@ -33,10 +30,15 @@ Tancapkan monitor dan hidupkan jetson.
 Setup keyboard, timezone, user, dan juga expand filesystem.
 gunakan ukuran filesystem maksimal.
 
-**Tolong pakai nama user name yaa**
+⚠ ⚠ ⚠
+**Tolong pakai nama user `name` yaa**
 
 **ada 4 kolom, semua diisi `name`**
 name-desktop diganti `name@name` **WAJIB**
+
+
+***
+
 
 
 ### POWER
