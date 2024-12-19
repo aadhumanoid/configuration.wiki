@@ -431,6 +431,11 @@ install semua yang dibutuhkan dengan
 
 `pip3 install netifaces`
 
+![WhatsApp Image 2024-12-19 at 23 37 43_2ce117af](https://github.com/user-attachments/assets/700309b6-e101-4a20-b6e4-2c0bc0dacf92)
+
+` pip3 install websockets `
+
+
 `nano ~/.bashrc`
 
 ```
@@ -547,6 +552,8 @@ Jika pakai cuda >=11 bisa gunakan [repo Linaom1214](https://github.com/Linaom121
 
 # Cara menjalankan Program
 ### Menghidupkan Robot
+
+`source devel/setup.bash`
 
 `roslaunch pycontroller walk.launch`
 
