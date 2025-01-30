@@ -701,7 +701,18 @@ ketika download sudah selesai, ekstrak di folder ....
 ![WhatsApp Image 2025-01-30 at 10 26 43_cb9ec312](https://github.com/user-attachments/assets/b29d061b-1c83-438b-bb9e-39997074c895)
 
 ## Anaconda
-1. pilih folder yolov7.main, pilih data, hapus file test, train, dan valid yang sebelumnya lalu masukkan file test, train, dan valid yang sudah diekstrak tadi.
+1. pilih folder yolov7.main > data 
+hapus file test, train, dan valid yang sebelumnya lalu masukkan file test, train, dan valid yang sudah diekstrak tadi.
+![WhatsApp Image 2025-01-30 at 10 41 42_eef5157a](https://github.com/user-attachments/assets/ae75bb08-4324-4dfc-a4f0-b7f5510885c7)
+
 2. edit coco jika ingin menambah nama label, edit nc: (sesuai jumlah label) dan names: sesuai nama labelnya.
+
 3. buka anaconda promt dan run as administrator
 4. sesuaikan folder letak yolov7-main jika berada di local disk D: pilih command:
+`cd..`
+`cd..`
+
+`d:`
+`cd yolov7-main`
+`conda activate myenvi`
+`python train.py --epochs 80 --workers 6 --device 0 --batch-size 15 --data data/coco.yaml --img 480 320 --cfg cfg/training/yolov7-tiny-custom.yaml --weights ./yolov7/yolov7-tiny.weights --name yolov7 --hyp data/hyp.scratch.tiny.yaml`
