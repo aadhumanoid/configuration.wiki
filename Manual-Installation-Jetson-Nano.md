@@ -666,7 +666,9 @@ roslaunch pycontroller walk.launch`
 4. Create new version yang ada tanda (+)
 ![WhatsApp Image 2025-01-30 at 10 20 27_07af8523](https://github.com/user-attachments/assets/4e983ace-5d55-46be-a009-4847922c82d4)
 5. Source Image
+
 💡Periksa source images yang akan ditrain pastikan sudah sesuai
+
 ![WhatsApp Image 2025-01-30 at 10 20 42_a64b6226](https://github.com/user-attachments/assets/1d95f079-1ee0-4023-9f22-a2be154bb2c7)
 
 6. Step train/test split 
@@ -688,7 +690,7 @@ sesuaikan size resolusi di menu resize untuk kamera raspi pilih 480x320
 ![WhatsApp Image 2025-01-30 at 10 21 47_20d19c42](https://github.com/user-attachments/assets/fb21c31c-dc93-43d7-9e21-260a16288a20)
 
 10. Download sataset
-💡Pilih download zip to computer dan unchecklist show download code & also train model for..., pilih format *YOLO v7 PyTorch*
+💡Pilih download zip to computer dan unchecklist show download code & also train model for..., pilih format *OLO v7 PyTorch
 
 ketika download sudah selesai, ekstrak di folder ....
 ![WhatsApp Image 2025-01-30 at 10 26 43_cb9ec312](https://github.com/user-attachments/assets/b29d061b-1c83-438b-bb9e-39997074c895)
