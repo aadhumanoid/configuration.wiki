@@ -661,12 +661,13 @@ roslaunch pycontroller walk.launch`
 ## Roboflow
 
 ***
+### Pilih project yang akan ditrain
 
-1. Buka roboflow
-2. Pilih project yang akan ditrain
 ![image](https://github.com/user-attachments/assets/b1a617d4-c3c5-413b-bd24-09718d645c36)
-3. Pilih version di sidebar kiri 
-4. Create new version yang ada tanda (+)
+
+### Pilih version di sidebar kiri 
+### Create new version yang ada tanda (+)
+
 ![WhatsApp Image 2025-01-30 at 10 20 27_07af8523](https://github.com/user-attachments/assets/4e983ace-5d55-46be-a009-4847922c82d4)
 
 ### Source Image
