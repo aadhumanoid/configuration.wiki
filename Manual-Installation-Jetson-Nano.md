@@ -658,6 +658,9 @@ roslaunch pycontroller walk.launch`
 `roslaunch op3_action_editor op3_action_editor.launch`
 
 # 12. Train Image Roboflow 
+## Roboflow
+
+***
 
 1. Buka roboflow
 2. Pilih project yang akan ditrain
@@ -696,3 +699,9 @@ Sesuaikan kebutuhan **minimal 9rb data train**
 
 ketika download sudah selesai, ekstrak di folder ....
 ![WhatsApp Image 2025-01-30 at 10 26 43_cb9ec312](https://github.com/user-attachments/assets/b29d061b-1c83-438b-bb9e-39997074c895)
+
+## Anaconda
+1. pilih folder yolov7.main, pilih data, hapus file test, train, dan valid yang sebelumnya lalu masukkan file test, train, dan valid yang sudah diekstrak tadi.
+2. edit coco jika ingin menambah nama label, edit nc: (sesuai jumlah label) dan names: sesuai nama labelnya.
+3. buka anaconda promt dan run as administrator
+4. sesuaikan folder letak yolov7-main jika berada di local disk D: pilih command:
