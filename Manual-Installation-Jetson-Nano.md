@@ -709,10 +709,15 @@ hapus file test, train, dan valid yang sebelumnya lalu masukkan file test, train
 
 3. buka anaconda promt dan run as administrator
 4. sesuaikan folder letak yolov7-main jika berada di local disk D: pilih command:
+
 `cd..`
+
 `cd..`
 
 `d:`
+
 `cd yolov7-main`
+
 `conda activate myenvi`
+
 `python train.py --epochs 80 --workers 6 --device 0 --batch-size 15 --data data/coco.yaml --img 480 320 --cfg cfg/training/yolov7-tiny-custom.yaml --weights ./yolov7/yolov7-tiny.weights --name yolov7 --hyp data/hyp.scratch.tiny.yaml`
