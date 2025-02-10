@@ -36,7 +36,7 @@ klik rebalance sesuikan validset 20% test set 10% train set 70%
 ***
 
 ### Preprocessing
-Sesuaikan size resolusi di menu resize untuk kamera raspi pilih 480x320
+Sesuaikan size resolusi di menu resize untuk kamera raspi pilih 480x320, apply auto orient
 
 ![WhatsApp Image 2025-01-30 at 10 21 19_9d119973](https://github.com/user-attachments/assets/080d0831-9bdc-4f19-a71a-14e0c442213a)
 
