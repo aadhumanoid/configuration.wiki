@@ -62,7 +62,7 @@ ketika download sudah selesai, ekstrak di folder ....
 
 ## Anaconda
 1. pilih folder yolov7.main > data 
-hapus file test, train, dan valid yang sebelumnya lalu masukkan file test, train, dan valid yang sudah diekstrak tadi.
+hapus file test dan cache, train, dan valid yang sebelumnya lalu masukkan file test, train, dan valid yang sudah diekstrak tadi.
 ![WhatsApp Image 2025-01-30 at 10 41 42_eef5157a](https://github.com/user-attachments/assets/ae75bb08-4324-4dfc-a4f0-b7f5510885c7)
 
 2. edit coco jika ingin menambah nama label, edit nc: (sesuai jumlah label) dan names: sesuai nama labelnya.
