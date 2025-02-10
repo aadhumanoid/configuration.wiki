@@ -1,3 +1,5 @@
+Build Training Model
+
 Pastikan perangkat training memiliki GPU NVIDIA GTX /RTX
 
 Install Anaconda3
