@@ -1,3 +1,9 @@
+Pastikan perangkat training memiliki GPU NVIDIA GTX /RTX
+
+Install Anaconda3
+[Install Aplikasi Anaconda3](https://www.anaconda.com/download/success)
+
+
 # 12. Train Image Roboflow 
 ## Roboflow
 
