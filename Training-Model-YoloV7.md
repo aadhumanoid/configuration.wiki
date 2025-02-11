@@ -95,3 +95,7 @@ hapus file test dan cache, train, dan valid yang sebelumnya lalu masukkan file t
 python train.py --epochs 80 --workers 6 --device 0 --batch-size 15 --data data/coco.yaml --img 480 320 --cfg cfg/training/yolov7-tiny-custom.yaml --weights ./yolov7/yolov7-tiny.weights --name yolov7 --hyp data/hyp.scratch.tiny.yaml
 
 ```
+sesuaikan epoch sesuai kebutuhan dan tunggu proses sampai selesai proses ini akan memakan waktu yang lebih lama
+
+5. buka folder yolov7-main > runs > train > yolov7 > weights dan rename file best.pt (bebas namun menyisakan .pt)
+
