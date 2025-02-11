@@ -98,4 +98,9 @@ python train.py --epochs 80 --workers 6 --device 0 --batch-size 15 --data data/c
 sesuaikan epoch sesuai kebutuhan dan tunggu proses sampai selesai proses ini akan memakan waktu yang lebih lama
 
 5. buka folder yolov7-main > runs > train > yolov7 > weights dan rename file best.pt (bebas namun menyisakan .pt)
+lalu copy command ini di anaconda prompt : ( ubah best.pt sesuai file yang sudah di rename)
 
+```
+python export.py --weights ./best.pt --device 0 --grid --end2end --simplify --topk-all 50 --iou-thres 0.5 --conf-thres 0.35 --img-size 480 320
+
+```
