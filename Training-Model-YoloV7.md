@@ -78,7 +78,7 @@ hapus file test dan cache, train, dan valid yang sebelumnya lalu masukkan file t
 
 2. edit coco jika ingin menambah nama label, edit nc: (sesuai jumlah label) dan names: sesuai nama labelnya.
 
-3. buka anaconda promt dan run as administrator
+3. buka anaconda promt dan run as administrator.
 4. Sesuaikan folder letak yolov7-main jika berada di local disk D: pilih command:
 
 `cd..`
@@ -96,7 +96,7 @@ python train.py --epochs 80 --workers 6 --device 0 --batch-size 15 --data data/c
 
 ```
 
-5. buka folder yolov7-main > runs > train > yolov7 > weights dan rename file best.pt (bebas namun menyisakan .pt).
+5. buka folder yolov7-main > runs > train > yolov7 > weights dan rename file best.pt bebas namun menyisakan .pt.
 ![Best11 pt](https://github.com/user-attachments/assets/85e33625-737e-4fe5-887c-8365a9ede000)
 
 6. copy command ini di anaconda prompt dan ubah best.pt sesuai file yang sudah di rename :
@@ -105,4 +105,4 @@ python train.py --epochs 80 --workers 6 --device 0 --batch-size 15 --data data/c
 python export.py --weights ./best.pt --device 0 --grid --end2end --simplify --topk-all 50 --iou-thres 0.5 --conf-thres 0.35 --img-size 480 320
 
 ```
-7. file yang sudah jadi bisa dilihat di folder yolov7-main dengan tipe file (.onnx).
+7. file yang sudah jadi bisa dilihat di folder yolov7-main dengan tipe file [.onnx].
