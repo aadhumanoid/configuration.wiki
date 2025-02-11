@@ -97,11 +97,13 @@ python train.py --epochs 80 --workers 6 --device 0 --batch-size 15 --data data/c
 ```
 
 5. buka folder yolov7-main > runs > train > yolov7 > weights dan rename file best.pt (bebas namun menyisakan .pt)
-lalu copy command ini di anaconda prompt : ( ubah best.pt sesuai file yang sudah di rename)
-![best pt](https://github.com/user-attachments/assets/59373ff0-d0be-434a-a704-c7ee3ce5cb22)
 
+![Best11 pt](https://github.com/user-attachments/assets/85e33625-737e-4fe5-887c-8365a9ede000)
+
+6. copy command ini di anaconda prompt dan ubah best.pt sesuai file yang sudah di rename :
 
 ```
 python export.py --weights ./best.pt --device 0 --grid --end2end --simplify --topk-all 50 --iou-thres 0.5 --conf-thres 0.35 --img-size 480 320
 
 ```
+7. file yang sudah jadi bisa dilihat di folder yolov7-main dengan tipe file .onnx
