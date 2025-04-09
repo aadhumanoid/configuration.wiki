@@ -12,13 +12,9 @@
 ![image](https://github.com/user-attachments/assets/cbbc73f2-652e-4a9e-bcaf-c9ba9947e940)
 7. Pada Vscode pilih new file text lalu rename requirements_gpu.txt lalu sv di file yolov7-main 
 ![image](https://github.com/user-attachments/assets/e4160310-3a89-4544-99aa-3637bb7c3eb1)
-8. Pada file requirements_gpu.txt isi dengan code berikut 
-`# For Torch GPU
+8. Pada file requirements_gpu.txt isi dengan code berikut :
+![image](https://github.com/user-attachments/assets/8a834608-dafc-42b2-a267-9d5158b48754)
 
--i https://download.pytorch.org/whl/cu113
-
-torch==1.11.0+cu113
-torchvision==0.12.0+cu113`
 
 
 
