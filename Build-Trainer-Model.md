@@ -2,5 +2,11 @@
 ![image](https://github.com/user-attachments/assets/42c2bd21-841d-4cb8-a20d-397b23116c14)
 2. Buka Github https://github.com/WongKinYiu/yolov7 pada menu code unduh semua file dalam bentuk ZIP 
 ![image](https://github.com/user-attachments/assets/24120c87-69ee-46e5-aeb0-b7911d378dd6)
+3. Buka folder yang sudah di download extract files, dan buka file requirements.txt menggunakan code vscode
+![image](https://github.com/user-attachments/assets/835956c9-176c-4c55-a3c8-bc928fa686fe)
+4. Hapus bagian yang di block 
+![image](https://github.com/user-attachments/assets/bf98f838-f763-4a56-b91d-52da88552a6f)
+
+
 
 
