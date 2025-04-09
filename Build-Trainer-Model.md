@@ -4,8 +4,11 @@
 ![image](https://github.com/user-attachments/assets/24120c87-69ee-46e5-aeb0-b7911d378dd6)
 3. Buka folder yang sudah di download extract files, dan buka file requirements.txt menggunakan code vscode
 ![image](https://github.com/user-attachments/assets/835956c9-176c-4c55-a3c8-bc928fa686fe)
-4. Hapus bagian yang di block 
+4. Hapus bagian yang di block lalu save
 ![image](https://github.com/user-attachments/assets/bf98f838-f763-4a56-b91d-52da88552a6f)
+5. Pada Vscode pilih new file text lalu rename requirements_gpu.txt lalu sv di file yolov7-main 
+![image](https://github.com/user-attachments/assets/e4160310-3a89-4544-99aa-3637bb7c3eb1)
+
 
 
 
