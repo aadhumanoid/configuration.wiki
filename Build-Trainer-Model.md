@@ -25,10 +25,10 @@
 ![image](https://github.com/user-attachments/assets/c94031c9-58cc-4083-aad9-29e536cfe235)
 
 dan masukkan perintah di bawah ini :
-a. conda create -n myenvi python=3.9
-b. conda activate myenvi
-c. pip install -r requirements.txt
-d. pip install -r requirements_gpu.txt
+* conda create -n myenvi python=3.9
+* conda activate myenvi
+* pip install -r requirements.txt
+* pip install -r requirements_gpu.txt
 
 
 
