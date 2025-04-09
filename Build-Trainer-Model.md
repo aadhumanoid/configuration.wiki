@@ -17,7 +17,9 @@
 8. Pada file requirements_gpu.txt isi dengan code berikut :
 ![image](https://github.com/user-attachments/assets/8a834608-dafc-42b2-a267-9d5158b48754)
 9. Buka Anaconda3(Anaconda Navigator) yang sudah di install, cari di dalamnya Anaconda Prompt kemudian install
+
 ![image](https://github.com/user-attachments/assets/625b18a6-f50d-4ce2-88c7-09ea33527805)
+
 10. Buka anaconda prompt, masuk ke folder yolov7 yang sudah di ekstrak 
 ![image](https://github.com/user-attachments/assets/c94031c9-58cc-4083-aad9-29e536cfe235)
  dan masukkan perintah di bawah ini :
