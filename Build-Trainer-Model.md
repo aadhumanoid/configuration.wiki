@@ -9,6 +9,7 @@
 5. Buka web Installasi pytorch https://pytorch.org/ scroll ke bawah dan pilih menu Previous versions of PyTorch
 
 ![image](https://github.com/user-attachments/assets/d9e47152-510b-44d9-b197-d0af642c6e45)
+
 6. Setelah itu scroll ke bawah pilih Cuda 11.3 pada PyTorch v1.11.0 pilih file yang di blok
 ![image](https://github.com/user-attachments/assets/cbbc73f2-652e-4a9e-bcaf-c9ba9947e940)
 7. Pada Vscode pilih new file text lalu rename requirements_gpu.txt lalu sv di file yolov7-main 
