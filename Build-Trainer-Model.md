@@ -29,6 +29,8 @@ dan masukkan perintah di bawah ini :
 * conda activate myenvi
 * pip install -r requirements.txt
 * pip install -r requirements_gpu.txt
+* pip install onnx
+* pip install onnx-graphsurgeon
 
 
 
