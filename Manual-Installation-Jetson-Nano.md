@@ -146,7 +146,7 @@ sudo ln -s python3.7m python3m
 💡 Pastikan link sudah benar
 
 ```
-cd /.
+cd
 sudo apt install python3-pip
 sudo apt remove python3-dev
 sudo apt install python3.7-dev
