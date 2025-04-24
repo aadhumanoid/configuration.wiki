@@ -389,8 +389,11 @@ Bisa install versi latest.
 wget https://github.com/Qengineering/Install-OpenCV-Jetson-Nano/raw/main/OpenCV-4-6-0.sh
 chmod +x ./OpenCV-4-6-0.sh
 nano ./OpenCV-4-6.0.sh
+
+apabila tidak muncul bisa copy paste [OpenCV](https://docs.google.com/document/d/1AkUj7N3M2_IJsRo5OVAp5DeVZfKbHcwJwVmgBrO42Wo/edit?usp=sharing)
 ```
 ![WhatsApp Image 2025-04-23 at 16 14 36_4e678198](https://github.com/user-attachments/assets/faf2d71d-b972-4a84-9f4f-1a369cf30c85)
+
 
 
   
