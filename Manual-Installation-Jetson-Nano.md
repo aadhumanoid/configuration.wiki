@@ -507,6 +507,7 @@ sudo usermod -aG dialout name
 
 ```
 cd agen3`(masuk ke folder yang di clone)
+www kalau dari github ambil di agen3_master
 rm -rf build devel
 catkin_make
 ```
